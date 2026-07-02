@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "192106150672",
+    "firebase_url": "https://puc-waste-decoders-default-rtdb.firebaseio.com",
+    "project_id": "puc-waste-decoders",
+    "storage_bucket": "puc-waste-decoders.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192106150672:android:51cf0e132e87aca83a0395",
+        "android_client_info": {
+          "package_name": "com.pucwaste.decoders"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJIE49tIQmdBFKI3CFdb4S28H8sJJ9fyo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192106150672:android:b06a678b3cad47213a0395",
+        "android_client_info": {
+          "package_name": "com.rahul.pucwastedecoders"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJIE49tIQmdBFKI3CFdb4S28H8sJJ9fyo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
